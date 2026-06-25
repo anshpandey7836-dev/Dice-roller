@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice roller</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body class="body">
+    <h1 class="heading"> 🎲 Dice Roller</h1>
+    <h4>How many Dice do you want to all ?</h4>
+  <div class="dice-container">
+    <button id="DiceButton1" onclick="selectDice(1)"> 1 </button>
+    <button id="DiceButton2" onclick="selectDice(2)"> 2 </button>
+    <button id="DiceButton3" onclick="selectDice(3)"> 3 </button>
+    <button id="DiceButton4" onclick="selectDice(4)"> 4 </button>  
+  </div>
+
+    <div class="pasa"></div>
+    <!-- <div id="one">
+   </div> -->
+  </div>
+    <section class="roll">
+    <button id="rollbtn" onclick="any()">Roll!</button>
+</section>
+
+<div class="laptable">
+    <h5 id="word">ROLL HISTORY</h5>
+
+    <div id="history">
+        <p id="erase">no content here.!</p>
+    </div>
+
+    <button id="clearbtn" onclick="clearhistory()">
+        clear history
+    </button>
+</div>
+<footer class="footer">
+        🪷 राधे कृष्णा | Made by Ansh Pandey | © aspiring Frontend Developer
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
